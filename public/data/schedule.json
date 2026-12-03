@@ -1,7 +1,7 @@
 {
   "meta": {
     "semester": "2026-2027 FALL SEMESTER",
-    "generatedAt": "2026-11-30T11:20:11Z",
+    "generatedAt": "2026-12-03T00:08:25Z",
     "sourceUrl": "https://docs.google.com/spreadsheets/d/1EKBtXh6KMGzqrgh8P_x1-gIwkV5sP6TFfyH-fHMpiOI/edit?usp=drivesdk",
     "saturdayNotes": [
       "SATURDAY — web-based interdisciplinary sessions only",
@@ -117,6 +117,16 @@
     {
       "id": "10-12-26",
       "name": "10.12.26",
+      "courses": [
+        "Linear Algebra"
+      ],
+      "officeHours": [],
+      "room": null,
+      "isCustom": false
+    },
+    {
+      "id": "14-12-26",
+      "name": "14.12.26",
       "courses": [
         "Linear Algebra"
       ],
@@ -945,6 +955,28 @@
       "id": "mon-1230-advisor-hour-comseh26"
     },
     {
+      "day": "MONDAY",
+      "startTime": "13:15",
+      "endTime": "14:40",
+      "subject": "Linear Algebra",
+      "type": "advisor",
+      "groupIds": [
+        "COMSE26A",
+        "COMSE26B",
+        "COMSEH26",
+        "COMCIF26"
+      ],
+      "teacherId": "14-12-26",
+      "teacherIds": [
+        "14-12-26"
+      ],
+      "teacherName": "14.12.26",
+      "room": "B204",
+      "isOnline": false,
+      "notes": null,
+      "id": "mon-1315-linear-algebra-comse26a-comse26b-comseh26-comcif26"
+    },
+    {
       "day": "TUESDAY",
       "startTime": "08:00",
       "endTime": "09:25",
@@ -1527,28 +1559,6 @@
       "isOnline": false,
       "notes": null,
       "id": "thu-1315-linear-algebra-comse26a-comse26b-comseh26-comcif26"
-    },
-    {
-      "day": "THURSDAY",
-      "startTime": "14:45",
-      "endTime": "16:10",
-      "subject": "Linear Algebra",
-      "type": "advisor",
-      "groupIds": [
-        "COMSE26A",
-        "COMSE26B",
-        "COMSEH26",
-        "COMCIF26"
-      ],
-      "teacherId": "10-12-26",
-      "teacherIds": [
-        "10-12-26"
-      ],
-      "teacherName": "10.12.26",
-      "room": "B204",
-      "isOnline": false,
-      "notes": null,
-      "id": "thu-1445-linear-algebra-comse26a-comse26b-comseh26-comcif26"
     },
     {
       "day": "FRIDAY",
