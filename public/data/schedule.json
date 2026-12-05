@@ -1,7 +1,7 @@
 {
   "meta": {
     "semester": "2026-2027 FALL SEMESTER",
-    "generatedAt": "2026-12-03T00:08:25Z",
+    "generatedAt": "2026-12-05T10:25:25Z",
     "sourceUrl": "https://docs.google.com/spreadsheets/d/1EKBtXh6KMGzqrgh8P_x1-gIwkV5sP6TFfyH-fHMpiOI/edit?usp=drivesdk",
     "saturdayNotes": [
       "SATURDAY — web-based interdisciplinary sessions only",
@@ -285,6 +285,16 @@
         }
       ],
       "room": "B107",
+      "isCustom": false
+    },
+    {
+      "id": "azhar-kazakbaeva-biglab-12-19",
+      "name": "Azhar Kazakbaeva Biglab 12/19",
+      "courses": [
+        "Programming language (Java)"
+      ],
+      "officeHours": [],
+      "room": null,
       "isCustom": false
     },
     {
@@ -1185,7 +1195,7 @@
       "teacherName": "Azhar Kazakbaeva",
       "room": "B110 LAB",
       "isOnline": false,
-      "notes": "Meet: https://meet.google.com/lookup/s4nf9negtghtecv5d5qnquokhs",
+      "notes": null,
       "id": "wed-0800-programming-language-java-comse26a"
     },
     {
@@ -1723,6 +1733,25 @@
     },
     {
       "day": "SATURDAY",
+      "startTime": "08:45",
+      "endTime": "10:10",
+      "subject": "Programming language (Java)",
+      "type": "regular",
+      "groupIds": [
+        "COMSE26A"
+      ],
+      "teacherId": "azhar-kazakbaeva-biglab-12-19",
+      "teacherIds": [
+        "azhar-kazakbaeva-biglab-12-19"
+      ],
+      "teacherName": "Azhar Kazakbaeva Biglab 12/19",
+      "room": null,
+      "isOnline": false,
+      "notes": "ВНИМАНИЕ: стоит в сетке SATURDAY, но Satur_comments указывает отсутствие очных пар в субботу",
+      "id": "sat-0845-programming-language-java-comse26a"
+    },
+    {
+      "day": "SATURDAY",
       "startTime": "10:15",
       "endTime": "11:40",
       "subject": "Manas Studies",
@@ -1742,6 +1771,25 @@
       "isOnline": true,
       "notes": "Web-based (указано в расписании и Satur_comments)",
       "id": "sat-1015-manas-studies-comse26a-comse26b-comseh26-comcif26"
+    },
+    {
+      "day": "SATURDAY",
+      "startTime": "11:45",
+      "endTime": "13:00",
+      "subject": "Programming language (Java)",
+      "type": "regular",
+      "groupIds": [
+        "COMSE26B"
+      ],
+      "teacherId": "azhar-kazakbaeva-biglab-12-19",
+      "teacherIds": [
+        "azhar-kazakbaeva-biglab-12-19"
+      ],
+      "teacherName": "Azhar Kazakbaeva Biglab 12/19",
+      "room": null,
+      "isOnline": false,
+      "notes": "ВНИМАНИЕ: стоит в сетке SATURDAY, но Satur_comments указывает отсутствие очных пар в субботу",
+      "id": "sat-1145-programming-language-java-comse26b"
     }
   ]
 }
